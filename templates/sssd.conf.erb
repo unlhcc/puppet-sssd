@@ -20,6 +20,9 @@ client_idle_timeout = <%= @client_idle_timeout %>
 <% if @entry_negative_timeout -%>
 entry_negative_timeout = <%= @entry_negative_timeout %>
 <% end -%>
+<% if @nss_timeout -%>
+timeout = <%= @nss_timeout %>
+<% end -%>
 
 
 [pam]

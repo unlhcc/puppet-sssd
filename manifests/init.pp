@@ -20,6 +20,7 @@ class sssd (
     $ldap_tls_cacert          = undef,
     $ldap_tls_cacertdir       = undef,
     $ldap_id_use_start_tls    = undef,
+    $nss_timeout              = undef,
     $refresh_expired_interval = undef,
     $sysconfig                = undef,
     ) {
